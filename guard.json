@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-05T11:55:20",
+  "fetched_at": "2026-12-06T11:22:02",
   "source": "guard.php",
   "status": "suspect:10",
   "error": null,
-  "scan_time": "2026-12-05 02:55",
+  "scan_time": "2026-12-06 02:22",
   "scan_path": "/home1/dolbom/public_html",
   "files_scanned": 85,
   "suspect": [
